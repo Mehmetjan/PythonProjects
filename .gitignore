@@ -1,0 +1,60 @@
+# Virtual environments and installed libraries
+venv/
+.venv/
+env/
+ENV/
+node_modules/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.manifest
+*.spec
+
+# Browser drivers
+chromedriver*
+geckodriver*
+IEDriverServer*
+msedgedriver*
+
+# IDE and editor metadata
+.idea/
+*.iml
+.vscode/
+.metadata/
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
